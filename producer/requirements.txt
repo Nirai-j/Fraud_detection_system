@@ -1,0 +1,5 @@
+# Producer dependencies
+kafka-python==2.0.2
+pandas==2.2.0
+numpy==1.26.3
+pyspark==3.5.0
